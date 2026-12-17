@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260">
+<title>FoldBar · 收起与下方浮栏示意</title>
+<defs>
+ <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#10394c"/><stop offset="1" stop-color="#408f88"/></linearGradient>
+ <g id="bar" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round">
+ <path d="M0 5a22 22 0 0 1 30 0 M5 11a14 14 0 0 1 20 0 M11 17q4-3 8 0"/>
+ <rect x="52" y="1" width="32" height="17" rx="5"/><path d="M88 7v5"/><rect x="56" y="5" width="20" height="9" rx="2" fill="white" stroke="none"/>
+ <text x="109" y="17" font-family="sans-serif" font-weight="600" font-size="21" fill="white" stroke="none">9:41</text>
+ </g>
+</defs>
+<rect width="960" height="260" rx="22" fill="url(#sky)"/>
+<circle cx="300" cy="174" r="32" fill="#ffdf9e"/>
+<path d="M0 198L130 124L200 173L252 160L362 206L487 146L710 236L866 161L960 189V260H0Z" fill="#7ac3af" opacity=".5"/>
+<path d="M0 238L105 184L186 211L274 184L414 236L531 201L690 240L885 191L960 216V260H0Z" fill="#154959"/>
+<path d="M480 26V234" stroke="#fff" opacity=".26"/>
+<g font-size="20" font-family="sans-serif" fill="white"><text x="32" y="63">收起</text><text x="512" y="63">下方浮栏</text></g>
+<use href="#bar" x="255" y="46"/><use href="#bar" x="735" y="46"/>
+<path d="M223 47l-9 9 9 9 M690 51l9 9 9-9" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M594 89H688L699 79L710 89H804Q822 89 822 107V145Q822 163 804 163H594Q576 163 576 145V107Q576 89 594 89" fill="#f3fbfa"/>
+<g fill="none" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round">
+<path stroke="#2975c6" d="M593 124l34-13-9 31-10-12-15-6 34-13-19 19"/>
+<path stroke="#18796f" d="M654 136a8 8 0 0 1-1-16 12 12 0 0 1 23 2 7 7 0 0 1 0 14Z"/>
+<g stroke="#b95b28"><circle cx="728" cy="126" r="16"/><path d="M728 116v11l7 4"/></g>
+<path stroke="#795ac1" d="M772 135v-10a15 15 0 0 1 30 0v10m-30-11h6v13h-6zm30 0h-6v13h6z"/>
+</g></svg>
